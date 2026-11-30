@@ -2,6 +2,7 @@
 include_once '../../scripts/librerias/validacion.php';
 include_once(dirname(__FILE__) . "/../../cabecera.php");
 
+
 //controlador
 
 $datos=[
